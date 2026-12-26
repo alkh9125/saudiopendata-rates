@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "update_source": "auto+manual",
   "banks": [
     {
@@ -14,13 +14,13 @@
       "personal": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "ok",
         "apr": 5.61,
         "apr_derived": false,
@@ -30,7 +30,7 @@
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -46,19 +46,19 @@
       "personal": {
         "max_amount": 2500000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 2500000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 6000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -74,19 +74,19 @@
       "personal": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -102,19 +102,19 @@
       "personal": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -130,19 +130,19 @@
       "personal": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -158,19 +158,19 @@
       "personal": {
         "max_amount": 500000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -186,19 +186,19 @@
       "personal": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1000000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     },
@@ -214,19 +214,19 @@
       "personal": {
         "max_amount": 1500000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "buyout": {
         "max_amount": 1500000,
         "max_years": 5,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       },
       "mortgage": {
         "max_amount": 5000000,
         "max_years": 30,
-        "last_updated": "2026-12-25",
+        "last_updated": "2026-12-26",
         "status": "unavailable"
       }
     }
